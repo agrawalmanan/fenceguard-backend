@@ -1,0 +1,12 @@
+{
+  "warningThreshold": 60,
+  "criticalThreshold": 75,
+  "cooldownTarget": 35,
+  "heatingRate": 3,
+  "coolingRate": 2,
+  "maxRPM": 3000,
+  "ratedCurrent": 5,
+  "ratedVoltage": 24,
+  "motorResistance": 1.2,
+  "updateInterval": 1000
+}
